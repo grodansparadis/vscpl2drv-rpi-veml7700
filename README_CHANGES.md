@@ -7,6 +7,9 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Fix: a log file that cannot be opened no longer stops the driver: it is reported, and the driver logs without it. The log file is only opened when file logging is enabled.
+- Fix: debug and trace messages reach the log when its level asks for them (the logger itself held them back at info).
+
 ## v2026.12.2-alpha - 2026-12-19
 
 First alpha: tested with simulated sensors only, not yet on a Raspberry Pi with a real sensor.
